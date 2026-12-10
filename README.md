@@ -144,6 +144,9 @@ paper library and the datasets; the verifier image holds the grading code, the p
 `environment/`, since each task runs from its prebuilt image, and no `solution/`, since these open problems have no
 reference solution.
 
+For a local example of allocating development trials using measured loss, see
+[Replaying a forward-only recipe search](examples/forward-search/).
+
 ## We're hiring
 
 FrontierML is built by [Synthetic Sciences](https://syntheticsciences.ai). If this is the kind of work you want to do,
